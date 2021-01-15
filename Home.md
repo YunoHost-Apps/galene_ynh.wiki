@@ -1,2 +1,2 @@
 - [Configuration file](https://github.com/YunoHost-Apps/galene_ynh/wiki/Configuration-file)
-- [Build binaries from source]()
+- [Build binaries from source](https://github.com/YunoHost-Apps/galene_ynh/wiki/Build-binaries-from-source)
