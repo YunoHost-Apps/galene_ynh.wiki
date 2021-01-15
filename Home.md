@@ -27,7 +27,7 @@ To check if the TURN server is up and running, type `/relay-test` in the chat bo
 
 ## How do I record my lecture?
 
-Make sure allow-recording is set in your group configuration. Log-in as an operator, then say /record before you start your lecture. Don't forget to say /unrecord at the end. You will find your recordings under https://server.example.com/recordings/groupname/. 
+Make sure `allow-recording` is set in your group configuration. Log-in as an operator, then say `/record` before you start your lecture. Don't forget to say `/unrecord` at the end. You will find your recordings under `https://server.example.com/recordings/groupname/`. 
 
 
 
