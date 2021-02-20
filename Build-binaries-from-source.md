@@ -15,7 +15,7 @@ for arch in ${archs[@]}; do
 	cp -R galene galene_$arch
 	cd galene_$arch
     
-    echo "Building $arch binary..."
+	echo "Building $arch binary..."
 	if [ $arch = arm6 ]
 	then
 		CGO_ENABLED=0 GOOS=linux GOARCH=arm GOARM=6 go build -ldflags='-s -w'
@@ -26,23 +26,14 @@ for arch in ${archs[@]}; do
 		CGO_ENABLED=0 GOOS=linux GOARCH=$arch go build -ldflags='-s -w'
 	fi
 	cd ..
-    echo "Compacting $arch folder and generating shasum..."
+	echo "Compacting $arch folder and generating shasum..."
 	tar -czf galene_${version}_Linux_${arch}.tar.gz galene_$arch
 	shasum -a 256 galene_${version}_Linux_${arch}.tar.gz >> checksums.txt
 	rm -rf galene_${arch}
-    echo "Done with $arch!"
+	echo "Done with $arch!"
 done
 
 rm -rf galene galene.tar.gz
 echo
 echo "Done all the tarballs!"
 ```
-## Create `tar.gz` files
-
-```
-tar -czf galene_VERSION_Linux_ARCH.tar.gz galene_VERSION_Linux_ARCH
-```
-
-## Edit a `shasum.txt` file
-```
-shasum -a 256 galene_VERSION_Linux_ARCH.tar.gz
