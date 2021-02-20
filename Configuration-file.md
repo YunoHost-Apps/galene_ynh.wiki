@@ -11,9 +11,10 @@
  	"comment": "Public Conference",
  	"description": "a human-readable description of the group; this is displayed on the landing page for public groups.",
  	"autolock": true,
+        "autokick": false,
 	"public": true,
 	"max-clients": 20,
-	"max-history-age": 14400,
+        "max-history-age": 14400,
 	"allow-recording": true,
 	"allow-anonymous": true,
 	"allow-subgroups": true,
@@ -47,6 +48,9 @@ the group.
    are automatically created when first accessed;
  - `autolock`: if true, the group will start locked and become locked
    whenever there are no clients with operator privileges;
+ - `autokick`: if true, all clients will be kicked out whenever there are
+   no clients with operator privileges; this is not recommended, prefer
+   the `autolock` option instead;
  - `redirect`: if set, then attempts to join the group will be redirected
    to the given URL; most other fields are ignored in this case;
  - `codecs`: this is a list of codecs allowed in this group.  The default
