@@ -7,6 +7,7 @@
 		{"username": "mom", "password": "0000"},
 		{"username": "dad", "password": "1111"}
 	],
+        "presenter": [{}],
 	"contact": "username@domain.com",
  	"comment": "Public Conference",
  	"description": "a human-readable description of the group; this is displayed on the landing page for public groups.",
