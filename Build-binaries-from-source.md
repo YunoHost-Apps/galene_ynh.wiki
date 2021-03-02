@@ -1,5 +1,4 @@
-## Build Galène binaries with Bash script
-
+## Build Galène binaries
 ```
 #!/bin/bash
 
