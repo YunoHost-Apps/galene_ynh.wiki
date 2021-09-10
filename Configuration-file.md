@@ -59,14 +59,13 @@ the group.
    
 Supported video codecs include:
 
- - `"vp8"` (compatible with all supported browsers);
- - `"vp9"` (better video quality than `"vp8"`, but incompatible with
-   older versions of Mac OS);
- - `"h264"` (incompatible with Debian, Ubuntu, and some Android devices,
-   recording is not supported).
+- "vp8" (compatible with all supported browsers);
+- "vp9" (better video quality, but incompatible with Safari);
+- "av1" (even better video quality, only supported by some browsers, recording is not supported, SVC is not supported);
+- "h264" (incompatible with Debian and with some Android devices, SVC is not supported).
 
-Supported audio codecs include `"opus"`, `"g722"`, `"pcmu"` and `"pcma"`.
-There is no good reason to use anything except Opus.
+
+Supported audio codecs include "opus", "g722", "pcmu" and "pcma". Only Opus can be recorded to disk. There is no good reason to use anything except Opus.
 
 ***
 
