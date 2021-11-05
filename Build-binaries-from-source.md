@@ -2,7 +2,7 @@
 ```
 #!/bin/bash
 
-version=0.3
+version=0.4.1
 archs=(amd64 386 arm6 arm7 arm64)
 
 curl https://codeload.github.com/jech/galene/tar.gz/galene-$version > galene.tar.gz
