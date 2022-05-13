@@ -2,8 +2,8 @@
 ```
 #!/bin/bash
 
-version=0.4.1
-archs=(amd64 386 arm6 arm7 arm64)
+version=0.5.2
+archs=(amd64 i386 arm7 arm64)
 
 curl https://codeload.github.com/jech/galene/tar.gz/galene-$version > galene.tar.gz
 tar -zxf galene.tar.gz
@@ -14,25 +14,23 @@ for arch in ${archs[@]}; do
 	cp -R galene galene_$arch
 	cd galene_$arch
     
-	echo "Building $arch binary..."
-	if [ $arch = arm6 ]
-	then
-		CGO_ENABLED=0 GOOS=linux GOARCH=arm GOARM=6 go build -ldflags='-s -w'
-	elif [ $arch = arm7 ]
+    echo "Building $arch binary..."
+	if [ $arch = arm7 ]
 	then
 		CGO_ENABLED=0 GOOS=linux GOARCH=arm GOARM=7 go build -ldflags='-s -w'
 	else
 		CGO_ENABLED=0 GOOS=linux GOARCH=$arch go build -ldflags='-s -w'
 	fi
 	cd ..
-	echo "Compacting $arch folder and generating shasum..."
+    echo "Compacting $arch folder and generating shasum..."
 	tar -czf galene_${version}_Linux_${arch}.tar.gz galene_$arch
 	shasum -a 256 galene_${version}_Linux_${arch}.tar.gz >> checksums.txt
 	rm -rf galene_${arch}
-	echo "Done with $arch!"
+    echo "Done with $arch!"
 done
 
 rm -rf galene galene.tar.gz
 echo
 echo "Done all the tarballs!"
+
 ```
