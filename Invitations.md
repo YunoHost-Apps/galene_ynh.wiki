@@ -1,4 +1,4 @@
-# Basic usage
+### Basic usage
 
 In order to generate a token, you must either be group operator or have
 specified
@@ -32,7 +32,7 @@ generating a wildcard token valid a day.  This should be expanded to pop
 up a friendly dialog, but I'm not likely to do that myself.
 
 
-# Token management
+### Token management
 
 Unlike the stateless tokens previously implemented, the tokens used by the
 /invite command are stateful: we keep track of all the tokens that we have
@@ -50,7 +50,7 @@ and you may extend its lifetime (even if it's been revoked):
     `/reinvite https://galene.org:8443/group/public/?token=xxx 2d`
 
 
-# Token storage
+### Token storage
 
 Tokens are stored in the file `data/var/tokens.jsonl`.  They are deleted
 one week after their expiration date.  The expiration date is stored in
